@@ -1,5 +1,7 @@
 # AllyhoRigX — Minimal Python scaffold
 
+[![CI](https://github.com/shelleeciablack12-coder/AllyhoRigX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shelleeciablack12-coder/AllyhoRigX/actions/workflows/ci.yml)
+
 This is a minimal Python project scaffold created to get you started.
 
 Quick start
